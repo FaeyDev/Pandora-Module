@@ -1,0 +1,5 @@
+# UserFaultFd based GC should use CMC and HSpaceCompact which is better
+ro.dalvik.vm.enable_uffd_gc=true
+persist.device_config.runtime_native_boot.enable_generational_cc=true
+dalvik.vm.gctype=CMC
+dalvik.vm.backgroundgctype=HSpaceCompact

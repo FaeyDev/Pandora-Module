@@ -1,0 +1,57 @@
+## MIUI Shit trimming
+## From: diting_V14.0.23.7.10.DEV, rubens_V14.0.23.7.10.DEV, xaga_V14.0.23.7.10.DEV, liuqin_V14.0.6.0
+## DoC: 2023/7/16, 2023/7/16, 2023/7/20, 2023/7/30
+
+# Native Super Resolution
+persist.sys.resolutiontuner.enable=true
+
+# Faster game loading
+debug.game.video.support=true
+
+# Malicious tunings
+ro.launcher.blur.appLaunch=1
+persist.sys.background_blur_supported=true
+persist.sys.background_blur_version=2
+ro.sf.blurs_are_expensive=0
+persist.sys.add_blurnoise_supported=true
+
+# Memory Management
+persist.miui.extm.enable=0
+persist.sys.mms.bg_apps_limit=255
+persist.sys.mms.compact_enable=false
+persist.sys.mms.single_compact_enable=false
+persist.sys.mmms.switch=false
+persist.sys.spc.enabled=false
+persist.sys.spc.pressure.enable=false
+persist.sys.spc.cpuexception.enable=false
+persist.sys.spc.cpuexception.threshold=2000
+
+# Prefetchers
+persist.mm.enable.prefetch=false
+persist.sys.preload.enable=false
+
+# Thermal
+persist.sys.enable_templimit=false
+ro.vendor.display.hwc_thermal_dimming=false
+ro.vendor.fps.switch.thermal=false
+ro.vendor.thermal.dimming.enable=false
+
+# Sched
+persist.sys.turbosched.enable=false
+persist.sys.turbosched.enable.coreApp.optimizer=false
+persist.sys.turbosched.enable_v2=false
+persist.sys.turbosched.enabletop20app=false
+persist.sys.turbosched.gaea.enable=false
+persist.sys.turbosched.thermal_break.enable=true
+persist.sys.miui.sf_cores=4-7
+persist.vendor.display.miui.composer_boost=4-7
+ro.miui.affinity.sfui=4-7
+ro.miui.affinity.sfre=4-7
+ro.miui.affinity.sfuireset=4-7
+
+# minetd
+vendor.minetd.enabled=0
+vendor.miwild.enabled=0
+
+# Debug
+persist.vendor.wifienhancelog=0

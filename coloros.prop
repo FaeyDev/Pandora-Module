@@ -1,0 +1,43 @@
+## OnePlus/Realme Shit Trimming
+## From: PHK110_11.A.42_0420_202306271536, RMX3562_11.C.22_1220_202306141552
+## DoC: 2023/7/16
+
+# Memory Management
+persist.sys.oplus.nandswap=false
+persist.sys.tasktracker.enable=false
+persist.sys.oppo.junkmonitor=false
+
+# Prefetchers
+persist.vendor.enable.preload=false
+sys.oplus.respreload.vipsdk.enabled=false
+
+# Thermal
+oplus.dex.tempcontrol=false
+ro.oplus.audio.thermal_control=0
+ro.camera.temperature.limit=500
+
+# Scheduler
+persist.sys.input.tracker.enable=false
+persist.sys.janktracker.enable=false
+persist.sys.midasd.enable=0
+ro.vendor.perf.scroll_opt=0
+sys.enable.hypnus=0
+persist.sys.horae.enable=1
+persist.sys.orms.name=
+
+# Debug
+persist.anr.dumpthr=0
+persist.bt.iot.enablelogging=false
+persist.sys.enable_adsp_dump=0
+persist.sys.enable_venus_dump=0
+persist.sys.oplus.bt.diagnose_tool_on=false
+persist.sys.oplus.bt.log_off_bt=false
+persist.sys.oplus.bt.switch_log.enable=false
+persist.sys.oplus.wifi.fulldump.enable=0
+ro.vendor.oplus.modemdump_enable=0
+sys.oplus.wifi.dump.enable=0
+
+# Unknown props
+persist.sys.enable_ad_switch=0
+persist.sys.obrain_obfuscate.enable=0
+persist.sys.oplus.bgdex2oat_enabled=false

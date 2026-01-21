@@ -1,0 +1,12 @@
+# dex2oat use everything in some scene
+pm.dexopt.bg-dexopt=everything
+pm.dexopt.cmdline=everything
+pm.dexopt.first-use=everything
+pm.dexopt.install=everything
+pm.dexopt.install-bulk=everything
+pm.dexopt.install-bulk-downgraded=everything
+pm.dexopt.install-bulk-secondary=everything
+pm.dexopt.install-bulk-secondary-downgraded=everything
+pm.dexopt.shared=everything
+dalvik.vm.systemservercompilerfilter=everything
+dalvik.vm.systemuicompilerfilter=everything
